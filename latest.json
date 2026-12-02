@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-02T10:46:32Z",
+  "updated_at": "2026-12-02T15:17:49Z",
   "source_name": "lotto-italia.it",
   "source_url": "https://www.lotto-italia.it/millionday/estratti",
   "is_demo": false,
   "draw": {
-    "draw_id": "2026-12-01-evening",
-    "date": "2026-12-01",
-    "slot": "evening",
-    "time": "20:30",
+    "draw_id": "2026-12-02-midday",
+    "date": "2026-12-02",
+    "slot": "midday",
+    "time": "13:00",
     "numbers": [
-      3,
-      7,
-      13,
-      37,
-      54
+      14,
+      17,
+      26,
+      36,
+      51
     ],
     "numbers_sorted": [
-      3,
-      7,
-      13,
-      37,
-      54
+      14,
+      17,
+      26,
+      36,
+      51
     ],
     "extra_numbers": [
-      6,
-      12,
-      45,
+      3,
+      30,
+      44,
       48,
-      52
+      55
     ],
     "extra_numbers_sorted": [
-      6,
-      12,
-      45,
+      3,
+      30,
+      44,
       48,
-      52
+      55
     ],
     "source": "lotto-italia.it",
     "source_url": "https://www.lotto-italia.it/millionday/estratti"
