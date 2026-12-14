@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:08:05Z",
+  "updated_at": "2026-12-14T02:26:16Z",
   "years": [
     2018,
     2019,
@@ -13,8 +13,8 @@
   ],
   "latest_year": 2026,
   "archive_start_date": "2018-02-07",
-  "total_draws": 4586,
-  "latest_draw_id": "2026-12-12-evening",
+  "total_draws": 4588,
+  "latest_draw_id": "2026-12-13-evening",
   "source": "lotto-italia.it",
   "source_url": "https://www.lotto-italia.it/millionday/estratti",
   "is_demo": false
