@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T14:46:44Z",
-  "draw_count": 4591,
+  "updated_at": "2026-12-16T05:00:02Z",
+  "draw_count": 4592,
   "from_date": "2018-02-07",
   "to_date": "2026-12-15",
   "hot_numbers": [
@@ -37,12 +37,12 @@
       436
     ],
     [
-      35,
+      2,
       435
     ],
     [
-      2,
-      434
+      35,
+      435
     ]
   ],
   "cold_numbers": [
@@ -212,7 +212,7 @@
     ],
     [
       2,
-      318
+      319
     ],
     [
       30,
@@ -243,8 +243,8 @@
       310
     ]
   ],
-  "avg_overlap": 0.4601,
-  "repeated_draws": 1828,
+  "avg_overlap": 0.4602,
+  "repeated_draws": 1829,
   "extra_hot_numbers": [
     [
       6,
