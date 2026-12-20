@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T22:30:00Z",
-  "draw_count": 4600,
+  "updated_at": "2026-12-20T16:05:46Z",
+  "draw_count": 4601,
   "from_date": "2018-02-07",
-  "to_date": "2026-12-19",
+  "to_date": "2026-12-20",
   "hot_numbers": [
     [
       16,
@@ -243,7 +243,7 @@
       310
     ]
   ],
-  "avg_overlap": 0.4601,
+  "avg_overlap": 0.46,
   "repeated_draws": 1832,
   "extra_hot_numbers": [
     [
