@@ -2,7 +2,7 @@
   "year": 2027,
   "source": "lotto-italia.it",
   "source_url": "https://www.lotto-italia.it/millionday/estratti",
-  "draw_count": 2,
+  "draw_count": 3,
   "draws": [
     {
       "draw_id": "2027-01-01-midday",
@@ -72,6 +72,42 @@
         25,
         30,
         38
+      ],
+      "source": "lotto-italia.it",
+      "source_url": "https://www.lotto-italia.it/millionday/estratti"
+    },
+    {
+      "draw_id": "2027-01-02-midday",
+      "date": "2027-01-02",
+      "slot": "midday",
+      "time": "13:00",
+      "numbers": [
+        14,
+        26,
+        27,
+        41,
+        47
+      ],
+      "numbers_sorted": [
+        14,
+        26,
+        27,
+        41,
+        47
+      ],
+      "extra_numbers": [
+        9,
+        32,
+        35,
+        37,
+        48
+      ],
+      "extra_numbers_sorted": [
+        9,
+        32,
+        35,
+        37,
+        48
       ],
       "source": "lotto-italia.it",
       "source_url": "https://www.lotto-italia.it/millionday/estratti"

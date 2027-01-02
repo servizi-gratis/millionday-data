@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:54:55Z",
+  "updated_at": "2027-01-02T17:22:50Z",
   "years": [
     2018,
     2019,
@@ -14,8 +14,8 @@
   ],
   "latest_year": 2027,
   "archive_start_date": "2018-02-07",
-  "total_draws": 4626,
-  "latest_draw_id": "2027-01-01-evening",
+  "total_draws": 4627,
+  "latest_draw_id": "2027-01-02-midday",
   "source": "lotto-italia.it",
   "source_url": "https://www.lotto-italia.it/millionday/estratti",
   "is_demo": false
